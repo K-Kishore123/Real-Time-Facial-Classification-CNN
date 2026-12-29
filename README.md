@@ -8,6 +8,12 @@ A deep learning project that uses a Convolutional Neural Network (CNN) to classi
 
 ## Features
 
+## Application Screenshots
+
+### Home Page
+
+![Home Page](home.png)
+
 - Upload an image and detect a face.
 - Webcam-based face detection and prediction.
 - Display predicted class and confidence score.
