@@ -4,7 +4,7 @@ A deep learning project that uses a Convolutional Neural Network (CNN) to classi
 
 ## Live Demo
 
-[Open Live Application](https://facial-classification-cnn.streamlit.app/)
+[Open Live Application](https://real-time-facial-classification-cnn-4cnc5bchnipdt7sxdeaztf.streamlit.app/)
 
 ## Features
 
